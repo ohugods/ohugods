@@ -67,6 +67,16 @@ Engenheiro de Software e CEO da **Dalmasio**, focado em **aplicações mobile, w
 
 <br />
 
+<img src="./assets/section-oss.svg" width="100%" alt="Open source" />
+
+<p align="center">
+  <a href="https://github.com/ohugods/mcp-readonly-postgres"><img src="./assets/case-mcp.svg" width="49%" alt="mcp-readonly-postgres" /></a>
+</p>
+
+A clean, generic rewrite of the read-only MCP server pattern I use in SpotFlow: AI agents query PostgreSQL through an allowlist, with parameterized SQL, masked personal data, `READ ONLY` transactions and timeouts. Tested, MIT licensed.
+
+<br />
+
 <img src="./assets/section-stack.svg" width="100%" alt="Operating stack" />
 
 <p align="center">
