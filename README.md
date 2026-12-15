@@ -61,7 +61,7 @@ Engenheiro de Software e CEO da **Dalmasio**, focado em **aplicações mobile, w
 | **VADM** · Vitória Ambiental | Internal **web dashboard**: operational visibility, **RDO management**, monitoring and admin UX. |
 | **IEMA panel** · Vitória Ambiental | Automated validation of waste transport manifests (MTR) against a government API, with batching, **1 h cache**, controlled parallelism and rate-limit queueing. From **2–4 h** to **10–20 min**, with ~**95% fewer API calls**. |
 | **VARC** · Vitória Ambiental | Report pipeline: **PDF ingestion**, editing, **live preview**, generation and client portal delivery. Reports that took **50+ minutes** now take **under 5**. |
-| **AgroFlow** | Rural management product: **Electron** + **web**, finance, stock, tasks and **interactive maps**, tuned for real properties. |
+| **AgroFlow** | **Local-first** farm management desktop app: no login, no cloud, no monthly fee. Fields drawn on **interactive maps** with cost per hectare and yield, tasks, crops, finance and stock. **Tauri 2 + React + SQLite** (first version on Electron), offline license check. |
 
 </details>
 
