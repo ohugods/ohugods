@@ -5,12 +5,14 @@
 ║                                                               ║
 ║   H U G O   D A L M A S I O                                   ║
 ║                                                               ║
-║   Software Engineer · Mobile · Web · Automation · Systems     ║
+║   Software Engineer · Applied AI · Mobile · Web · Systems     ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 </pre>
 
-**Software Engineer building mobile, web and automation systems with AI, design and real-world business logic.**
+**Software Engineer building mobile, web and AI-powered systems with design and real-world business logic.**
+
+<sub>CEO & founder of [Dalmasio](https://dalmasio.dev) · Anthropic Academy certified (Claude Code, MCP)</sub>
 
 <sub>Engenheiro de Software · Brasil · BRT (UTC−3) · Remote-first</sub>
 
@@ -20,6 +22,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)](https://react.dev/)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=111)](https://supabase.com/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=fff)](https://www.anthropic.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hugods-0A66C2?style=flat-square&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/hugods/)
 
 </div>
 
@@ -33,7 +37,9 @@
 
 ## About
 
-I’m a full-stack / mobile engineer who bridges **software engineering, product thinking, automation, AI-assisted delivery and business context** — shipping systems that are fast, reliable and intentional in the UI.
+I’m a full-stack / mobile engineer who bridges **software engineering, product thinking, automation, AI engineering and business context** — shipping systems that are fast, reliable and intentional in the UI.
+
+A growing part of my work is **AI engineering**: products built on top of LLMs (**Claude API**, agents, tool use, **MCP servers**) and **AI-assisted development** to ship faster without lowering the bar.
 
 I care about **offline-first mobile**, **internal dashboards**, **integrations**, **PDF workflows**, **auth/storage/data on Supabase**, and **interfaces that stay calm under real operational pressure**.
 
@@ -42,7 +48,7 @@ I care about **offline-first mobile**, **internal dashboards**, **integrations**
 <details>
 <summary><strong>Em português (curto)</strong></summary>
 
-Engenheiro de Software focado em **aplicações mobile, web, automações e sistemas operacionais com impacto real**. Construo produtos sob medida, ferramentas internas e fluxos que sobrevivem ao mundo físico — especialmente **operação de campo**, **sincronização** e **ganho de produtividade**.
+Engenheiro de Software e CEO da **Dalmasio**, focado em **aplicações mobile, web, IA aplicada, automações e sistemas operacionais com impacto real**. Construo produtos sob medida, ferramentas internas e fluxos que sobrevivem ao mundo físico — especialmente **operação de campo**, **sincronização** e **ganho de produtividade**.
 
 </details>
 
@@ -59,7 +65,11 @@ Engenheiro de Software focado em **aplicações mobile, web, automações e sist
 
 **Data & platform**
 
-`Supabase` · `PostgreSQL` · `REST APIs` · `Auth` · `Storage`
+`Supabase` · `PostgreSQL` · `Prisma` · `REST APIs` · `Auth` · `Storage`
+
+**AI engineering**
+
+`Claude API` · `Model Context Protocol (MCP)` · `LLM agents & tool use` · `Claude Code`
 
 **UI & desktop**
 
@@ -84,12 +94,20 @@ Engenheiro de Software focado em **aplicações mobile, web, automações e sist
 
 > Some repositories are **private** or under **client confidentiality**. Where links aren’t public, I still document **architecture, stack and impact** — the engineering is real even when the repo isn’t on display.
 
+### Products · built at Dalmasio
+
+| | |
+|:---|:---|
+| **[SpotFlow](https://spotflow.site)** | Dalmasio’s first **SaaS**, live in production. Shopee affiliate **offer discovery** with recurring niche routines, **trackable links**, approval flow and automated publishing to **WhatsApp** groups/channels (Telegram as second channel). **Node + Prisma + PostgreSQL**, scheduled workers, **Stripe / Mercado Pago** billing, 2FA, contract and e2e tests — plus an in-house **read-only MCP server** so AI agents can work with operational data without exposing customer data. |
+| **Salve** | **Roadside assistance platform** — two **React Native / Expo** apps (drivers and tow/repair providers) in a shared monorepo: guided triage, nearby quotes, in-app payment, tracking and reviews. **Supabase Edge Functions** (OTP, routing, push, ops alerts) and **Mercado Pago** (charges, boleto, wallet, refunds). |
+
 ### Main quest · systems that shipped
 
 | | |
 |:---|:---|
 | **VAPP — Vitória Ambiental Process Platform** | Mobile operations for field teams — **offline-first**, resilient sync to **Supabase**, **PDF generation**, **digital signatures**, workflows for drivers/operators when connectivity is unreliable. |
 | **VADM — Vitória Ambiental Data Monitoring** | Internal **web dashboard** — operational visibility, **RDO management**, monitoring, admin UX, data organized for decision-making. |
+| **IEMA Panel — manifest validation** | Automated validation of waste transport manifests (MTR) against a government API — batching, **1h cache**, controlled parallelism and rate-limit queueing. **Impact:** from **2–4 h** to **10–20 min**, with ~**95% fewer API calls**. |
 | **VARC — Vitória Ambiental Reports Creator** | Document/report pipeline — **PDF ingestion**, editing, **live preview**, generation, API integration, storage and client portal delivery. **Impact:** report flows that could exceed **50 minutes** are now completed in **under 5 minutes** — without inventing extra metrics. |
 
 ### Strong side quest · product surface
@@ -114,18 +132,31 @@ Craft-led sites and portfolios delivered for clients, including **Kaio Designer*
 
 ## Dalmasio
 
-**Dalmasio** is a digital studio building **websites, systems, automations and custom software** for businesses — the commercial arm behind several deliveries, without turning this profile into a corporate brochure.
+**[Dalmasio](https://dalmasio.dev)** is the studio I founded and run as CEO — **custom software, automation and AI** for small and mid-sized businesses, and the home of products like **SpotFlow**. It’s the commercial arm behind most deliveries above, without turning this profile into a corporate brochure.
 
-- Studio · **Dalmasio**
-- **Dalmasio is a digital studio building websites, systems, automations and custom software for businesses.**
+- Site · [dalmasio.dev](https://dalmasio.dev) · LinkedIn · [Dalmasio](https://www.linkedin.com/company/dalmasio/)
 
-<sub>PT: *A Dalmasio é um estúdio digital focado em sites, sistemas, automações e soluções sob medida para empresas.*</sub>
+<sub>PT: *A Dalmasio é um estúdio de software sob medida, automação e IA para pequenas e médias empresas.*</sub>
+
+---
+
+## Certifications
+
+| Anthropic Academy | |
+|:---|:---|
+| Claude 101 | [verify](https://academy.claude.com/verify/c6c3e6ecf5031dc17704f3292c8af24b) |
+| Claude Code 101 | [verify](https://academy.claude.com/verify/5229680976d13a52de1c8dc3124e2d94) |
+| Claude Code in Action | [verify](https://academy.claude.com/verify/c95a94ee48efca4172cbdbe6896a783a) |
+| Introduction to Model Context Protocol | [verify](https://academy.claude.com/verify/48027342ba964fb28ae1b617e41eac7d) |
+| Model Context Protocol: Advanced Topics | [verify](https://academy.claude.com/verify/e4335408e484086f393612f79cd95ec4) |
+
+<sub>Also: GitHub Career Essentials, AWS Cloud Architecture (LinkedIn), Oracle for Devs (Rocketseat), freeCodeCamp JS Algorithms & Responsive Web Design.</sub>
 
 ---
 
 ## Availability
 
-Open to **freelance / PJ**, **B2B partnerships**, and **remote opportunities** where engineering, product and purpose align.
+Open to **remote engineering roles** (especially **AI** and product-focused teams), **freelance / PJ** and **B2B partnerships** where engineering, product and purpose align.
 
 Prefer **remote**. **BRT / UTC−3.**
 
