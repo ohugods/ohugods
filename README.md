@@ -10,9 +10,9 @@
 
 <br /><br />
 
-[![Site](https://img.shields.io/badge/dalmasio.dev-0f2a21?style=for-the-badge&logo=googlechrome&logoColor=5eead4)](https://dalmasio.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hugods-0f2a21?style=for-the-badge&logo=linkedin&logoColor=5eead4)](https://www.linkedin.com/in/hugods/)
-[![Email](https://img.shields.io/badge/hugo.devbr@gmail.com-0f2a21?style=for-the-badge&logo=gmail&logoColor=5eead4)](mailto:hugo.devbr@gmail.com)
+[![Site](https://img.shields.io/badge/dalmasio.dev-0f2a21?style=for-the-badge&logo=googlechrome&logoColor=5eead4&labelColor=0f2a21)](https://dalmasio.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hugods-0f2a21?style=for-the-badge&logo=linkedin&logoColor=5eead4&labelColor=0f2a21)](https://www.linkedin.com/in/hugods/)
+[![Email](https://img.shields.io/badge/hugo.devbr@gmail.com-0f2a21?style=for-the-badge&logo=gmail&logoColor=5eead4&labelColor=0f2a21)](mailto:hugo.devbr@gmail.com)
 
 </div>
 
